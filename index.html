@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  
+  <link rel="stylesheet" href="src/output.css">
+  <title>Frontend Mentor | Pomodoro app</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <img src="assets/logo.svg" alt="logo">
+
+  <div class="p-2 h-15 flex justify-center items-center gap-4 bg-blue-950 rounded-4xl">
+    <button type="button" class="button active">
+      pomodoro
+    </button>
+    
+    <button type="button" class="button">
+      short break
+    </button>
+    
+    <button type="button" class="button">
+      long break
+    </button>
+    
+  </div>
+  
+  <div class="w-80 h-80 mt-6 rounded-full 
+  flex justify-center items-center
+  bg-linear-to-r from-gradient-dark to-gradient-light shadow-black shadow-md shado">
+    <div class="relative w-70 h-70 bg-blue-950 rounded-full  
+    flex flex-col justify-center items-center gap-5
+    text-blue-50 text-2xl">
+      <div id="timer" class="timer" aria-label="Circle timer counting down"></div>
+      <div class="z-10 bg-blue-950 w-11/12 h-11/12 rounded-full
+      flex flex-col justify-center items-center">
+        <p class="font-bold text-7xl">
+          17:59
+        </p>
+        <button type="button">
+          pause
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- start  -->
+  <!-- restart -->
+
+  <button id="settings" 
+  class="" 
+  type="button" aria-label="Open settings">
+    <img src="assets/icon-settings.svg" alt="Settings">
+  </button>
+
+  <dialog id="settings-dialog" open
+  class="
+  z-100 p-4 w-5/6 h-11/12 rounded-xl">
+    <div aria-label="Settings Header"
+    class="flex justify-between">
+      <h1>
+        Settings
+      </h1>
+
+      <button id="close-settings" type="button" aria-label="Close the settings">
+        <img src="assets/icon-close.svg">
+      </button>
+    </div>
+
+    <form>
+      <fieldset id="form-time">
+        <legend>
+          Time (minutes)
+        </legend>
+        
+        <label>pomodoro</label>
+        <input type="number" min="0" max="20" value="20">
+        
+        <label>short break</label>
+        <input type="number" min="0" max="20" value="20">
+
+        <label>long break</label>
+        <input type="number" min="0" max="20" value="20">
+      </fieldset>
+
+      <fieldset id="form-font">
+        <legend>Font</legend>
+        
+        <label for="font-1">Aa</label>
+        <input id="font-1" type="radio" name="radio-font">
+
+        <label for="font-2">Aa</label>
+        <input id="font-2" type="radio" name="radio-font">
+
+        <label for="font-3">Aa</label>
+        <input id="font-3" type="radio" name="radio-font">
+      </fieldset>
+
+      <fieldset id="form-color">
+        <legend>Color</legend>
+
+        <input id="color-1" type="radio" name="radio-color">
+
+        <input id="color-2" type="radio" name="radio-color">        
+        
+        <input id="color-3" type="radio" name="radio-color">
+      </fieldset>
+
+      <button type="submit" aria-label="Apply settings">Apply</button>
+    </form>
+  </dialog>
+
+</body>
+</html>
